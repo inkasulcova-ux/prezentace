@@ -10,6 +10,7 @@
 <meta property="og:description" content="Hromadné importy, SEO popisy CZ/SK, feedy a úpravy Shoptetu. Spolupráce na dálku.">
 <meta property="og:url" content="https://inkasulcova.cz/">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://inkasulcova.cz/foto.jpg">
 <style>
   :root{
     --bg:#fbfaf7; --ink:#1d2321; --muted:#5d6763; --line:#e3e0d8;
@@ -53,6 +54,9 @@
   .contact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:32px;max-width:640px}
   .contact p{margin-bottom:8px}
   footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:15px}
+  .hero-grid{display:grid;grid-template-columns:1fr 300px;gap:48px;align-items:center}
+  .portrait{width:100%;height:auto;border-radius:18px;box-shadow:0 12px 32px rgba(0,0,0,.12)}
+  @media (max-width:800px){.hero-grid{grid-template-columns:1fr}.portrait{max-width:240px;order:-1}}
   @media (max-width:640px){nav{display:none}.hero{padding:56px 0 40px}}
 </style>
 </head>
@@ -73,10 +77,15 @@
 
 <main>
   <div class="hero wrap">
+   <div class="hero-grid">
+    <div>
     <span class="eyebrow">Specialistka na e-shopy na Shoptetu</span>
     <h1>Postarám se o obsah a data vašeho e-shopu, abyste se vy mohli věnovat prodeji.</h1>
     <p class="lead">E-shopům se věnuji od roku 2010. Pomohu s texty, SEO i GEO, nastavením administrace, UX a hromadnou správou produktů – komplexně, od dat po to, co vidí zákazník.</p>
     <a class="cta" href="#kontakt">Nezávazně poptat</a>
+    </div>
+    <img class="portrait" src="foto.jpg" width="720" height="960" alt="Inka Šulcová">
+   </div>
   </div>
 
   <section id="o-mne">
