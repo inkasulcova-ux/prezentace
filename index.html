@@ -7,57 +7,118 @@
 <meta name="description" content="Komplexní péče o e-shopy na Shoptetu od roku 2010: texty, SEO a GEO, nastavení administrace, UX, hromadné importy a feedy. Spolupráce na dálku.">
 <link rel="canonical" href="https://inkasulcova.cz/">
 <meta property="og:title" content="Inka Šulcová – správa a obsah e-shopů na Shoptetu">
-<meta property="og:description" content="Hromadné importy, SEO popisy CZ/SK, feedy a úpravy Shoptetu. Spolupráce na dálku.">
+<meta property="og:description" content="Texty, SEO a GEO, nastavení a UX e-shopů na Shoptetu. Spolupráce na dálku.">
 <meta property="og:url" content="https://inkasulcova.cz/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://inkasulcova.cz/foto.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#fbfaf7; --ink:#1d2321; --muted:#5d6763; --line:#e3e0d8;
-    --accent:#1f6f5c; --accent-soft:#e6f1ed; --card:#ffffff;
+    --paper:#F6F7F3;
+    --ink:#1E2922;
+    --moss:#3D5A44;
+    --sage:#DCE3DA;
+    --mist:#EBEFE8;
+    --wine:#7A2233;
+    --muted:#55625A;
+    --serif:"Literata",Georgia,serif;
+    --sans:"Instrument Sans",system-ui,-apple-system,sans-serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-       background:var(--bg);color:var(--ink);line-height:1.6;font-size:17px}
-  a{color:var(--accent)}
-  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
-  header{border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:10}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{font-family:var(--sans);background:var(--paper);color:var(--ink);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--wine);text-underline-offset:3px}
+  a:focus-visible,.cta:focus-visible{outline:2px solid var(--wine);outline-offset:3px;border-radius:2px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+
+  /* Hlavička */
+  header{position:sticky;top:0;z-index:10;background:rgba(246,247,243,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--sage)}
   header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .logo{font-weight:700;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
-  nav a{margin-left:20px;text-decoration:none;color:var(--muted);font-size:15px}
+  .logo{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--ink);text-decoration:none}
+  nav a{margin-left:26px;color:var(--muted);text-decoration:none;font-size:15px;font-weight:500}
   nav a:hover{color:var(--ink)}
-  .hero{padding:88px 0 64px}
-  .eyebrow{display:inline-block;background:var(--accent-soft);color:var(--accent);font-size:14px;
-           font-weight:600;padding:4px 12px;border-radius:999px;margin-bottom:20px}
-  h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.02em;max-width:760px}
-  .lead{font-size:20px;color:var(--muted);max-width:640px;margin-top:20px}
-  .cta{display:inline-block;margin-top:32px;background:var(--accent);color:#fff;text-decoration:none;
-       padding:14px 26px;border-radius:10px;font-weight:600}
-  .cta:hover{filter:brightness(1.08)}
-  section{padding:64px 0;border-top:1px solid var(--line)}
-  h2{font-size:28px;letter-spacing:-.01em;margin-bottom:28px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
-  .card h3{font-size:18px;margin-bottom:8px}
-  .card p{color:var(--muted);font-size:16px}
-  ul.check{list-style:none;display:grid;gap:12px;max-width:720px}
-  ul.check li{padding-left:30px;position:relative}
-  ul.check li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;
-       background:var(--accent-soft);box-shadow:inset 0 0 0 5px var(--accent)}
-  .refs a{display:block;font-weight:600;font-size:18px;text-decoration:none;margin-bottom:6px}
-  .refs a:hover{text-decoration:underline}
-  .steps{counter-reset:s;display:grid;gap:16px;max-width:720px}
-  .steps li{list-style:none;counter-increment:s;padding-left:48px;position:relative}
-  .steps li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;
-       background:var(--ink);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px}
-  .contact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:32px;max-width:640px}
-  .contact p{margin-bottom:8px}
-  footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:15px}
-  .hero-grid{display:grid;grid-template-columns:1fr 300px;gap:48px;align-items:center}
-  .portrait{width:100%;height:auto;border-radius:18px;box-shadow:0 12px 32px rgba(0,0,0,.12)}
-  @media (max-width:800px){.hero-grid{grid-template-columns:1fr}.portrait{max-width:240px;order:-1}}
-  @media (max-width:640px){nav{display:none}.hero{padding:56px 0 40px}}
+
+  /* Úvod */
+  .hero{padding-top:80px;padding-bottom:96px}
+  .hero-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:end}
+  h1{font-family:var(--serif);font-weight:500;font-size:clamp(38px,5.4vw,64px);line-height:1.08;letter-spacing:-.015em;font-variation-settings:"opsz" 72}
+  .lead{font-size:20px;color:var(--muted);max-width:34em;margin-top:28px}
+  .hero-actions{display:flex;align-items:center;gap:28px;margin-top:40px;flex-wrap:wrap}
+  .cta{display:inline-block;background:var(--wine);color:#fff;text-decoration:none;padding:15px 28px;border-radius:999px;font-weight:600;font-size:16px}
+  .cta:hover{background:#651B2A}
+  .since{font-size:15px;color:var(--muted)}
+  .since strong{font-family:var(--serif);font-size:28px;font-weight:500;color:var(--moss);display:block;line-height:1}
+  .portrait-wrap{position:relative;justify-self:end;width:100%;max-width:380px}
+  .portrait-wrap::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:200px 200px 16px 16px;background:var(--sage)}
+  .portrait{position:relative;display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:200px 200px 16px 16px}
+
+  /* Sekce */
+  section{padding:96px 0}
+  section.tint{background:var(--mist)}
+  h2{font-family:var(--serif);font-weight:500;font-size:clamp(30px,3.6vw,42px);line-height:1.15;letter-spacing:-.01em;margin-bottom:40px;font-variation-settings:"opsz" 48}
+  .split{display:grid;grid-template-columns:1fr 1.6fr;gap:64px;align-items:start}
+  .split h2{margin-bottom:0;position:sticky;top:96px}
+
+  /* O mně */
+  .about p{font-family:var(--serif);font-size:20px;line-height:1.7;margin-bottom:22px;max-width:36em}
+  .about p:last-child{margin-bottom:0}
+  .facts{display:flex;gap:48px;margin-top:40px;padding-top:28px;border-top:1px solid var(--sage);flex-wrap:wrap}
+  .facts div{font-size:15px;color:var(--muted);max-width:14em}
+  .facts b{display:block;font-family:var(--serif);font-weight:500;font-size:22px;color:var(--ink);margin-bottom:2px}
+
+  /* Služby */
+  .services{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+  .service{padding:26px 0;border-top:1px solid #C9D3C7}
+  .service h3{font-family:var(--serif);font-weight:600;font-size:22px;margin-bottom:8px}
+  .service p{color:var(--muted);font-size:17px}
+
+  /* Reference */
+  .refs{list-style:none}
+  .refs li{display:grid;grid-template-columns:1fr 1.3fr;gap:32px;align-items:baseline;padding:28px 0;border-top:1px solid var(--sage)}
+  .refs li:last-child{border-bottom:1px solid var(--sage)}
+  .refs a{font-family:var(--serif);font-size:clamp(24px,3vw,32px);font-weight:500;color:var(--ink);text-decoration:none}
+  .refs a:hover{color:var(--wine);text-decoration:underline}
+  .refs p{color:var(--muted)}
+
+  /* Spolupráce */
+  .steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+  .steps li{counter-increment:s;font-size:17px}
+  .steps li::before{content:counter(s);display:block;font-family:var(--serif);font-size:44px;font-weight:500;color:var(--moss);line-height:1;margin-bottom:14px}
+  .terms{margin-top:64px;display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;padding:32px 36px;background:var(--paper);border-radius:16px}
+  .price{font-family:var(--serif);font-size:44px;font-weight:500;line-height:1;color:var(--ink)}
+  .price small{display:block;font-family:var(--sans);font-size:15px;color:var(--muted);margin-top:8px;font-weight:400}
+  .terms ul{list-style:none;color:var(--muted);display:grid;gap:6px}
+
+  /* Kontakt */
+  .contact{text-align:left}
+  .contact h2{margin-bottom:20px}
+  .contact .intro{color:var(--muted);max-width:30em;margin-bottom:28px}
+  .mail{font-family:var(--serif);font-size:clamp(26px,4.2vw,48px);font-weight:500;color:var(--wine);text-decoration:none;border-bottom:2px solid currentColor;word-break:break-all}
+  .mail:hover{color:#651B2A}
+  .contact-meta{display:flex;gap:40px;flex-wrap:wrap;margin-top:40px;font-size:16px;color:var(--muted)}
+  .contact-meta b{display:block;color:var(--ink);font-weight:600}
+
+  footer{padding:36px 0;border-top:1px solid var(--sage);color:var(--muted);font-size:15px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+  @media (max-width:900px){
+    .hero-grid,.split{grid-template-columns:1fr;gap:40px}
+    .split h2{position:static}
+    .portrait-wrap{justify-self:start;max-width:260px;order:-1}
+    .services{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .refs li{grid-template-columns:1fr;gap:6px}
+    .terms{grid-template-columns:1fr;gap:20px}
+  }
+  @media (max-width:640px){
+    nav{display:none}
+    .hero{padding-top:48px;padding-bottom:64px}
+    section{padding:64px 0}
+    .steps{grid-template-columns:1fr}
+  }
 </style>
 </head>
 <body>
@@ -65,7 +126,7 @@
 <header>
   <div class="wrap">
     <a class="logo" href="#">Inka Šulcová</a>
-    <nav>
+    <nav aria-label="Hlavní navigace">
       <a href="#o-mne">O mně</a>
       <a href="#sluzby">Služby</a>
       <a href="#reference">Reference</a>
@@ -77,51 +138,62 @@
 
 <main>
   <div class="hero wrap">
-   <div class="hero-grid">
-    <div>
-    <span class="eyebrow">Specialistka na e-shopy na Shoptetu</span>
-    <h1>Postarám se o obsah a data vašeho e-shopu, abyste se vy mohli věnovat prodeji.</h1>
-    <p class="lead">E-shopům se věnuji od roku 2010. Pomohu s texty, SEO i GEO, nastavením administrace, UX a hromadnou správou produktů – komplexně, od dat po to, co vidí zákazník.</p>
-    <a class="cta" href="#kontakt">Nezávazně poptat</a>
+    <div class="hero-grid">
+      <div>
+        <h1>Postarám se o obsah a data vašeho e-shopu na Shoptetu, abyste se vy mohli věnovat prodeji.</h1>
+        <p class="lead">Pomohu s texty, SEO i GEO, nastavením administrace, UX a hromadnou správou produktů. Komplexně, od dat po to, co vidí zákazník.</p>
+        <div class="hero-actions">
+          <a class="cta" href="#kontakt">Nezávazně poptat</a>
+          <p class="since"><strong>od roku 2010</strong>se věnuji e-shopům</p>
+        </div>
+      </div>
+      <div class="portrait-wrap">
+        <img class="portrait" src="foto.jpg" width="720" height="960" alt="Inka Šulcová">
+      </div>
     </div>
-    <img class="portrait" src="foto.jpg" width="720" height="960" alt="Inka Šulcová">
-   </div>
   </div>
 
-  <section id="o-mne">
-    <div class="wrap">
+  <section id="o-mne" class="tint">
+    <div class="wrap split">
       <h2>O mně</h2>
-      <p style="max-width:720px;margin-bottom:16px">E-shopům se věnuji od roku 2010. Za tu dobu jsem prošla vším, co provoz e-shopu obnáší – od zakládání produktů a psaní textů přes nastavení administrace až po feedy, srovnávače a úpravy vzhledu. Poslední čtyři roky se specializuji na platformu Shoptet.</p>
-      <p style="max-width:720px;margin-bottom:16px">Vystudovala jsem obor Český jazyk a literatura a psaní textů se věnuji od vysoké školy. Odborné znalosti mám také ze střední zahradnické školy se specializací na ekologii a tvorbu krajiny, a proto mi sedí i texty o zahradě, pěstování a přírodě.</p>
-      <p style="max-width:720px">Baví mě řešit e-shop jako celek. Dobrý popis produktu nestačí, pokud zákazník nenajde kategorii, filtr nefunguje nebo feed posílá na Heureku špatná data. Proto se dívám na texty, SEO, GEO (viditelnost v AI vyhledávačích), interní nastavení i UX najednou.</p>
+      <div class="about">
+        <p>E-shopům se věnuji od roku 2010. Za tu dobu jsem prošla vším, co provoz e-shopu obnáší – od zakládání produktů a psaní textů přes nastavení administrace až po feedy, srovnávače a úpravy vzhledu. Poslední čtyři roky se specializuji na platformu Shoptet.</p>
+        <p>Vystudovala jsem obor Český jazyk a literatura a psaní textů se věnuji od vysoké školy. Odborné znalosti mám také ze střední zahradnické školy se specializací na ekologii a tvorbu krajiny, a proto mi sedí i texty o zahradě, pěstování a přírodě.</p>
+        <p>Baví mě řešit e-shop jako celek. Dobrý popis produktu nestačí, pokud zákazník nenajde kategorii, filtr nefunguje nebo feed posílá na Heureku špatná data. Proto se dívám na texty, SEO, GEO (viditelnost v AI vyhledávačích), interní nastavení i UX najednou.</p>
+        <div class="facts">
+          <div><b>Od roku 2010</b>práce s e-shopy</div>
+          <div><b>4 roky</b>specializace na Shoptet</div>
+          <div><b>Čeština a literatura</b>vystudovaný obor</div>
+        </div>
+      </div>
     </div>
   </section>
 
   <section id="sluzby">
     <div class="wrap">
       <h2>S čím pomohu</h2>
-      <div class="grid">
-        <div class="card">
-          <h3>Hromadné importy a exporty</h3>
-          <p>Zakládání a úpravy stovek produktů najednou přes XLSX a CSV: varianty, ceny, parametry, kategorie a filtrování.</p>
-        </div>
-        <div class="card">
+      <div class="services">
+        <div class="service">
           <h3>Texty, SEO a GEO</h3>
           <p>Produktové a kategoriové popisy, meta description a FAQ, které fungují ve vyhledávačích i v AI odpovědích a zákazníkům usnadní nákup.</p>
         </div>
-        <div class="card">
-          <h3>Slovenská verze e-shopu</h3>
-          <p>Plnohodnotný překlad produktů a kategorií z češtiny do slovenštiny se zachováním HTML struktury.</p>
-        </div>
-        <div class="card">
-          <h3>Feedy a srovnávače</h3>
-          <p>Příprava a čištění feedů pro Heureku, Zboží.cz, Alzu a Mergado, napojení dodavatelských XML feedů.</p>
-        </div>
-        <div class="card">
+        <div class="service">
           <h3>Nastavení e-shopu a UX</h3>
           <p>Interní nastavení administrace, struktura kategorií a filtrů a úpravy šablony pomocí CSS a JavaScriptu pro pohodlnější nákup.</p>
         </div>
-        <div class="card">
+        <div class="service">
+          <h3>Hromadné importy a exporty</h3>
+          <p>Zakládání a úpravy stovek produktů najednou přes XLSX a CSV: varianty, ceny, parametry, kategorie a filtrování.</p>
+        </div>
+        <div class="service">
+          <h3>Slovenská verze e-shopu</h3>
+          <p>Plnohodnotný překlad produktů a kategorií z češtiny do slovenštiny se zachováním HTML struktury.</p>
+        </div>
+        <div class="service">
+          <h3>Feedy a srovnávače</h3>
+          <p>Příprava a čištění feedů pro Heureku, Zboží.cz, Alzu a Mergado, napojení dodavatelských XML feedů.</p>
+        </div>
+        <div class="service">
           <h3>Průběžná správa obsahu</h3>
           <p>Pravidelná péče o e-shop: nové produkty, aktualizace cen a skladovosti, kategorie a texty.</p>
         </div>
@@ -129,24 +201,23 @@
     </div>
   </section>
 
-  <section id="reference">
+  <section id="reference" class="tint">
     <div class="wrap">
-      <h2>Na čem pracuji</h2>
-      <p style="color:var(--muted);margin-bottom:24px;max-width:640px">E-shopy, které spravuji – od produktových dat přes popisy až po feedy a úpravy šablony.</p>
-      <div class="grid refs">
-        <div class="card">
+      <h2>E-shopy, které spravuji</h2>
+      <ul class="refs">
+        <li>
           <a href="https://www.kleckashop.cz" target="_blank" rel="noopener">kleckashop.cz</a>
           <p>Široký sortiment pro zahradu, pěstování a chovatele.</p>
-        </div>
-        <div class="card">
+        </li>
+        <li>
           <a href="https://www.moderninakup.cz" target="_blank" rel="noopener">moderninakup.cz</a>
           <p>Kuchyňské a domácí potřeby včetně vlastních značek.</p>
-        </div>
-        <div class="card">
+        </li>
+        <li>
           <a href="https://www.dezishop.cz" target="_blank" rel="noopener">dezishop.cz</a>
           <p>Dezinfekční prostředky a rohože, automatický import z velkoobchodního feedu.</p>
-        </div>
-      </div>
+        </li>
+      </ul>
     </div>
   </section>
 
@@ -159,24 +230,26 @@
         <li>Po odsouhlasení pracuji na dálku přes administraci Shoptetu nebo s exportem produktů.</li>
         <li>Výsledek společně zkontrolujeme. U větších úprav nejdřív ověřím vzorek produktů.</li>
       </ol>
-      <ul class="check" style="margin-top:36px">
-        <li>Spolupráce na dálku po celé ČR a SR</li>
-        <li>Komunikace e-mailem nebo online</li>
-        <li>Hodinová sazba 500 Kč bez DPH, u větších zakázek cena za projekt předem</li>
-        <li>Fakturace jako OSVČ, plátce DPH</li>
-      </ul>
+      <div class="terms" style="background:var(--mist)">
+        <p class="price">500 Kč / hod<small>bez DPH, u větších zakázek cena za projekt předem</small></p>
+        <ul>
+          <li>Spolupráce na dálku po celé ČR a SR</li>
+          <li>Komunikace e-mailem nebo online</li>
+          <li>Fakturace jako OSVČ, plátce DPH</li>
+        </ul>
+      </div>
     </div>
   </section>
 
-  <section id="kontakt">
+  <section id="kontakt" class="tint contact">
     <div class="wrap">
-      <h2>Kontakt</h2>
-      <div class="contact">
-        <p><strong>Inka Šulcová</strong></p>
-        <p>E-mail: <a href="mailto:inka.sulcova@gmail.com">inka.sulcova@gmail.com</a></p>
-        <p>IČO: 02582805 · plátce DPH</p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/inka-sulcova/" target="_blank" rel="noopener">linkedin.com/in/inka-sulcova</a></p>
-        <p style="color:var(--muted)">Okolí Ostravy · práce na dálku</p>
+      <h2>Ozvěte se mi</h2>
+      <p class="intro">Popište, s čím potřebujete pomoct, a pošlete odkaz na váš e-shop. Odpovím s návrhem postupu a cenou.</p>
+      <a class="mail" href="mailto:inka.sulcova@gmail.com">inka.sulcova@gmail.com</a>
+      <div class="contact-meta">
+        <div><b>Inka Šulcová</b>IČO 02582805, plátce DPH</div>
+        <div><b>LinkedIn</b><a href="https://www.linkedin.com/in/inka-sulcova/" target="_blank" rel="noopener">linkedin.com/in/inka-sulcova</a></div>
+        <div><b>Působím</b>okolí Ostravy, práce na dálku</div>
       </div>
     </div>
   </section>
@@ -184,8 +257,8 @@
 
 <footer>
   <div class="wrap">
-    E-shopy tvořím a spravuji na platformě <a href="https://www.shoptet.cz/" target="_blank" rel="noopener">Shoptet</a>.
-    &nbsp;·&nbsp; © 2026 Inka Šulcová
+    <span>E-shopy tvořím a spravuji na platformě <a href="https://www.shoptet.cz/" target="_blank" rel="noopener">Shoptet</a>.</span>
+    <span>© 2026 Inka Šulcová</span>
   </div>
 </footer>
 
