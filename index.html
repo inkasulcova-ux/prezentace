@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inka Šulcová – správa a obsah e-shopů na Shoptetu</title>
-<meta name="description" content="Komplexní péče o e-shopy na Shoptetu od roku 2010: texty, SEO a GEO, nastavení administrace, UX, hromadné importy a feedy. Spolupráce na dálku.">
+<title>Správa e-shopů na Shoptetu – texty, importy, feedy | Inka Šulcová</title>
+<meta name="description" content="Správa e-shopů na Shoptetu od roku 2010: produktové texty, SEO a optimalizace pro AI vyhledávače, hromadné importy, feedy, nastavení a UX. Spolupráce na dálku.">
 <link rel="canonical" href="https://inkasulcova.cz/">
-<meta property="og:title" content="Inka Šulcová – správa a obsah e-shopů na Shoptetu">
-<meta property="og:description" content="Texty, SEO a GEO, nastavení a UX e-shopů na Shoptetu. Spolupráce na dálku.">
+<meta property="og:title" content="Správa e-shopů na Shoptetu – texty, importy, feedy | Inka Šulcová">
+<meta property="og:description" content="Texty, SEO, importy, feedy, nastavení a UX e-shopů na Shoptetu. Spolupráce na dálku.">
 <meta property="og:url" content="https://inkasulcova.cz/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://inkasulcova.cz/foto.jpg">
@@ -50,7 +50,8 @@
   .name span{display:block}
   .name .outline{color:transparent;-webkit-text-stroke:1.5px var(--ink);position:relative;display:inline-block}
   .name .outline .mark{position:absolute;left:-.42em;top:.12em;width:.34em;height:.16em}
-  .tagline{margin-top:40px;max-width:30em;font-size:clamp(17px,1.5vw,20px);color:#555}
+  .claim{margin-top:44px;font-size:clamp(22px,2.3vw,32px);letter-spacing:-.02em;line-height:1.15;max-width:28em}
+  .tagline{margin-top:16px;max-width:30em;font-size:clamp(17px,1.5vw,20px);color:#555}
   .hero .cta{margin-top:32px}
   .scroll{position:absolute;bottom:calc(14vw + 28px);left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--grey)}
   .cta{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600;font-size:16px;padding:16px 30px;border-radius:999px;transition:background .2s}
@@ -115,12 +116,14 @@
 
   /* Reference */
   .refs-sec{padding:130px 0;border-top:1px solid var(--line)}
-  .refs-sec h2{font-size:clamp(44px,5.6vw,76px);margin-bottom:56px}
+  .refs-sec h2{font-size:clamp(44px,5.6vw,76px)}
+  .refs-sec .sub{color:var(--grey);margin:14px 0 48px;font-size:18px}
   .refs{list-style:none}
   .refs a{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding:28px 0;border-top:1px solid var(--line);text-decoration:none}
   .refs li:last-child a{border-bottom:1px solid var(--line)}
   .refs strong{font-family:var(--head);font-weight:700;font-size:clamp(36px,4.8vw,68px);letter-spacing:-.04em;line-height:1;transition:color .25s,transform .35s;display:inline-block}
   .refs span{color:#555;font-size:17px}
+  .refs span b{display:block;color:var(--ink);font-weight:600;margin-bottom:4px}
   .refs a:hover strong{color:var(--accent);transform:translateX(14px)}
 
   /* Spolupráce */
@@ -134,6 +137,14 @@
   .price .big small{display:block;font-family:var(--body);font-weight:400;font-size:17px;letter-spacing:0;color:#9A9A9A;margin-top:16px}
   .price ul{list-style:none}
   .price li{padding:14px 0;border-bottom:1px solid #333;color:#D5D5D5;display:flex;gap:14px;align-items:center}
+  .packs{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px;margin-top:90px;align-items:stretch}
+  .packs h3{font-size:clamp(26px,2.6vw,36px);align-self:center}
+  .pack{border:1px solid #333;border-radius:4px;padding:26px 28px;display:flex;flex-direction:column;gap:6px}
+  .pack b{font-weight:600;color:var(--accent)}
+  .pack span{font-family:var(--head);font-weight:700;font-size:clamp(34px,3.4vw,46px);letter-spacing:-.03em;line-height:1}
+  .pack small{color:#9A9A9A;font-size:14px}
+  .notes{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:64px;color:#B5B5B5;font-size:16px}
+  .notes b{display:block;color:var(--paper);font-weight:600;margin-bottom:6px}
   .price li::before{content:"";width:14px;height:7px;flex:none;background:var(--accent);clip-path:polygon(0 35%,100% 0,100% 100%,0 100%)}
 
   /* Kontakt */
@@ -161,6 +172,7 @@
     .portrait{position:static;max-width:380px}
     .steps{grid-template-columns:1fr 1fr}
     .refs a{grid-template-columns:1fr;gap:8px}
+    .packs,.notes{grid-template-columns:1fr}
   }
   @media (max-width:640px){
     .wrap{padding-left:22px;padding-right:22px}
@@ -194,7 +206,8 @@
 
 <main>
   <section class="hero">
-    <h1 class="name"><span>Inka</span><span class="outline"><i class="mark" aria-hidden="true"></i>Šulcová</span></h1>
+    <p class="name head"><span>Inka</span><span class="outline"><i class="mark" aria-hidden="true"></i>Šulcová</span></p>
+    <h1 class="claim">Správa e-shopů na Shoptetu – texty, importy, feedy</h1>
     <p class="tagline">Postarám se o obsah a data vašeho e-shopu na Shoptetu, abyste se vy mohli věnovat prodeji.</p>
     <a class="cta" href="#kontakt">Nezávazně poptat</a>
     <span class="scroll" aria-hidden="true">Scroll</span>
@@ -207,7 +220,7 @@
         <div class="reveal">
           <i class="mark" aria-hidden="true"></i>
           <p>E-shopům se věnuji <em>od roku 2010</em>. Za tu dobu jsem prošla vším, co provoz e-shopu obnáší – od zakládání produktů a psaní textů přes nastavení administrace až po feedy, srovnávače a úpravy vzhledu. Poslední <em>čtyři roky se specializuji na Shoptet</em>.</p>
-          <p>Baví mě řešit e-shop jako celek. Dobrý popis produktu nestačí, když zákazník nenajde kategorii nebo filtr nefunguje. Proto se dívám na <em>texty, SEO, GEO, vizuál, nastavení i UX</em> najednou. Úpravy přitom dělám <em>na základě vyhodnocení dat</em>, ne podle pocitu.</p>
+          <p>Baví mě řešit e-shop jako celek. Dobrý popis produktu nestačí, když zákazník nenajde kategorii nebo filtr nefunguje. Proto se dívám na <em>texty, SEO, GEO (optimalizaci pro AI vyhledávače), vizuál, nastavení i UX</em> najednou. Úpravy přitom dělám <em>na základě vyhodnocení dat</em>, ne podle pocitu.</p>
         </div>
         <figure class="portrait">
           <img src="foto.jpg" width="720" height="960" alt="Inka Šulcová" loading="lazy">
@@ -217,15 +230,15 @@
       <div class="facts">
         <div><b>2010</b><span>od té doby pracuji s e-shopy</span></div>
         <div><b>4 roky</b><span>specializace na Shoptet</span></div>
-        <div><b>ČJL</b><span>vystudovaný obor Český jazyk a literatura</span></div>
+        <div><b>Čeština</b><span>vystudovaný obor Český jazyk a literatura</span></div>
       </div>
     </div>
   </section>
 
   <div class="ribbon" aria-hidden="true">
     <div class="track">
-      <span>Texty</span><span>SEO a GEO</span><span>Nastavení e-shopu</span><span>UX</span><span>Hromadné importy</span><span>Feedy</span><span>Slovenská verze</span><span>Shoptet</span>
-      <span>Texty</span><span>SEO a GEO</span><span>Nastavení e-shopu</span><span>UX</span><span>Hromadné importy</span><span>Feedy</span><span>Slovenská verze</span><span>Shoptet</span>
+      <span>Texty</span><span>SEO a AI vyhledávače</span><span>Nastavení e-shopu</span><span>UX</span><span>Hromadné importy</span><span>Feedy</span><span>Slovenská verze</span><span>Shoptet</span>
+      <span>Texty</span><span>SEO a AI vyhledávače</span><span>Nastavení e-shopu</span><span>UX</span><span>Hromadné importy</span><span>Feedy</span><span>Slovenská verze</span><span>Shoptet</span>
     </div>
   </div>
 
@@ -235,7 +248,7 @@
         <div class="wrap">
           <div class="intro"><i class="mark" aria-hidden="true"></i><h2>S čím pomohu</h2></div>
           <ul class="svc-list">
-            <li class="svc"><div><h3>Texty, SEO a GEO</h3><p>Produktové a kategoriové popisy, meta description a FAQ, které fungují ve vyhledávačích i v AI odpovědích a zákazníkům usnadní nákup.</p></div><span class="num" aria-hidden="true">01</span></li>
+            <li class="svc"><div><h3>Texty a SEO</h3><p>Produktové a kategoriové popisy, meta description a FAQ, které fungují ve vyhledávačích i v AI odpovědích (GEO) a zákazníkům usnadní nákup.</p></div><span class="num" aria-hidden="true">01</span></li>
             <li class="svc"><div><h3>Nastavení e-shopu a UX</h3><p>Interní nastavení administrace, struktura kategorií a filtrů a úpravy šablony pomocí CSS a JavaScriptu.</p></div><span class="num" aria-hidden="true">02</span></li>
             <li class="svc"><div><h3>Hromadné importy</h3><p>Zakládání a úpravy stovek produktů najednou přes XLSX a CSV: varianty, ceny, parametry, kategorie a filtrování.</p></div><span class="num" aria-hidden="true">03</span></li>
             <li class="svc"><div><h3>Feedy a srovnávače</h3><p>Feedy pro Heureku, Zboží.cz, Alzu a Mergado, napojení dodavatelských XML feedů.</p></div><span class="num" aria-hidden="true">04</span></li>
@@ -252,10 +265,11 @@
   <section id="reference" class="refs-sec">
     <div class="wrap">
       <h2>E-shopy, které spravuji</h2>
+      <p class="sub">Co jsem na nich udělala</p>
       <ul class="refs">
-        <li><a href="https://www.kleckashop.cz" target="_blank" rel="noopener"><strong>kleckashop.cz</strong><span>Široký sortiment pro zahradu, pěstování a chovatele.</span></a></li>
-        <li><a href="https://www.moderninakup.cz" target="_blank" rel="noopener"><strong>moderninakup.cz</strong><span>Kuchyňské a domácí potřeby včetně vlastních značek.</span></a></li>
-        <li><a href="https://www.dezishop.cz" target="_blank" rel="noopener"><strong>dezishop.cz</strong><span>Dezinfekční prostředky a rohože, automatický import z velkoobchodního feedu.</span></a></li>
+        <li><a href="https://www.kleckashop.cz" target="_blank" rel="noopener"><strong>kleckashop.cz</strong><span><b>E-shop jsem nastavovala od začátku.</b> Dnes se produkty automaticky aktualizují z několika napojených dodavatelských feedů. Sortiment pro zahradu, pěstování a chovatele.</span></a></li>
+        <li><a href="https://www.moderninakup.cz" target="_blank" rel="noopener"><strong>moderninakup.cz</strong><span><b>Aktualizace produktů podle současných požadavků.</b> Kuchyňské a domácí potřeby včetně vlastních značek.</span></a></li>
+        <li><a href="https://www.dezishop.cz" target="_blank" rel="noopener"><strong>dezishop.cz</strong><span><b>Hromadná úprava popisů prostřednictvím exportů.</b> Dezinfekční prostředky a rohože, automatický import z velkoobchodního feedu.</span></a></li>
       </ul>
     </div>
   </section>
@@ -278,6 +292,15 @@
           <li>Fakturace jako OSVČ, plátce DPH</li>
         </ul>
       </div>
+      <div class="packs">
+        <h3>Průběžná správa – měsíční balíčky</h3>
+        <div class="pack"><b>5 hodin</b><span>2 500 Kč</span><small>měsíčně bez DPH</small></div>
+        <div class="pack"><b>10 hodin</b><span>4 500 Kč</span><small>měsíčně bez DPH</small></div>
+      </div>
+      <div class="notes">
+        <p><b>Přístup do administrace</b>Pracuji přes vlastní uživatelský účet v administraci Shoptetu s omezenými právy, která nastavíte vy.</p>
+        <p><b>Co nedělám</b>PPC kampaně a grafiku na zakázku.</p>
+      </div>
     </div>
   </section>
 
@@ -287,6 +310,7 @@
       <p class="lead">Popište, s čím potřebujete pomoct, a pošlete odkaz na váš e-shop. Odpovím s návrhem postupu a cenou.</p>
       <a class="mail" href="mailto:inka.sulcova@gmail.com">inka.sulcova@gmail.com</a>
       <div class="meta">
+        <div><b>Telefon</b><a href="tel:+420777187389">+420 777 187 389</a><br>ideálně po domluvě e-mailem</div>
         <div><b>Inka Šulcová</b>IČO 02582805, plátce DPH</div>
         <div><b>LinkedIn</b><a href="https://www.linkedin.com/in/inka-sulcova/" target="_blank" rel="noopener">linkedin.com/in/inka-sulcova</a></div>
         <div><b>Působím</b>okolí Ostravy, práce na dálku</div>
