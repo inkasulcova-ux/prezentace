@@ -11,164 +11,171 @@
 <meta property="og:url" content="https://inkasulcova.cz/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://inkasulcova.cz/foto.jpg">
-<meta name="theme-color" content="#4A0E1D">
+<meta name="theme-color" content="#0E0E0E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@62..125,400..800&family=Rubik+Wet+Paint&family=Rubik+Spray+Paint&display=swap" rel="stylesheet">
 <style>
   :root{
-    --wine:#4A0E1D;
-    --wine-2:#6E1A2E;
-    --blush:#F6C9CC;
-    --fern:#2E6A3C;
-    --mint:#E4EFE1;
-    --paper:#FBF8F4;
-    --ink:#1A1416;
-    --sans:"Bricolage Grotesque",system-ui,sans-serif;
-    --serif:"Instrument Serif",Georgia,serif;
+    --black:#0E0E0E;
+    --asphalt:#1B1B1B;
+    --concrete:#3A3A3A;
+    --grey:#8C8C8C;
+    --fog:#D6D6D4;
+    --white:#F4F4F2;
+    --stencil:"Anton",Impact,sans-serif;
+    --body:"Archivo",system-ui,sans-serif;
+    --drip:"Rubik Wet Paint","Anton",sans-serif;
+    --spray:"Rubik Spray Paint","Anton",sans-serif;
+    --noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    --torn:polygon(0 2%,7% 0,15% 2.5%,24% .5%,33% 2%,44% 0,55% 2.5%,64% .5%,76% 2%,86% 0,100% 1.5%,99% 14%,100% 28%,98.5% 42%,100% 57%,99% 71%,100% 86%,98.5% 100%,89% 98%,77% 100%,66% 97.5%,54% 100%,43% 98%,31% 100%,20% 97.5%,9% 100%,0 98%,1.2% 85%,0 71%,1.5% 56%,0 42%,1% 28%,0 14%);
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth;overflow-x:clip}
-  body{font-family:var(--sans);font-size:18px;line-height:1.6;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  body{font-family:var(--body);font-size:18px;line-height:1.6;color:var(--white);background:var(--asphalt);-webkit-font-smoothing:antialiased;position:relative}
+  body::before{content:"";position:fixed;inset:0;background:var(--noise);opacity:.09;pointer-events:none;z-index:100;mix-blend-mode:overlay}
   a{color:inherit}
-  :focus-visible{outline:3px solid var(--blush);outline-offset:3px;border-radius:4px}
+  :focus-visible{outline:3px dashed var(--white);outline-offset:4px}
   .wrap{max-width:1200px;margin:0 auto;padding-left:28px;padding-right:28px}
 
   /* ---------- Hlavička ---------- */
-  header{position:absolute;top:0;left:0;right:0;z-index:20;color:var(--blush)}
+  header{position:absolute;top:0;left:0;right:0;z-index:30}
   header .wrap{display:flex;justify-content:space-between;align-items:center;height:76px}
-  .logo{font-weight:700;font-size:17px;text-decoration:none;letter-spacing:-.01em}
-  nav a{margin-left:26px;text-decoration:none;font-size:15px;font-weight:500;opacity:.85}
-  nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+  .logo{font-family:var(--spray);font-size:24px;text-decoration:none;letter-spacing:.02em}
+  nav a{margin-left:24px;text-decoration:none;font-family:var(--stencil);font-size:17px;letter-spacing:.06em;text-transform:uppercase;color:var(--fog)}
+  nav a:hover{color:var(--white);text-decoration:line-through;text-decoration-thickness:3px}
 
   /* ---------- Úvod ---------- */
-  .hero{background:var(--wine);color:var(--blush);position:relative;overflow:hidden;padding-top:120px}
-  .hero-inner{position:relative;display:grid;grid-template-columns:1fr minmax(240px,320px);gap:48px;align-items:end}
-  .name{font-family:var(--serif);font-style:italic;font-weight:400;line-height:.9;letter-spacing:-.03em;
-        font-size:clamp(96px,15vw,230px);position:relative;z-index:1;white-space:nowrap}
-  .name span{display:block}
-  .name .last{font-style:normal;margin-left:.3em;color:#fff}
-  .photo{position:relative;z-index:2;transform:rotate(3deg)}
-  .photo img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 24px 24px;border:3px solid var(--blush)}
-  .sprig{position:absolute;z-index:3;width:120px;left:-64px;bottom:-20px;color:var(--blush);transform:rotate(-12deg)}
-  .hero-bottom{position:relative;z-index:3;display:flex;gap:40px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;padding:48px 0 64px}
-  .tagline{font-size:clamp(22px,2.4vw,30px);line-height:1.25;font-weight:600;max-width:22em;color:#fff;letter-spacing:-.01em}
-  .tagline em{font-family:var(--serif);font-weight:400;font-size:1.15em;color:var(--blush)}
-  .cta{display:inline-flex;align-items:center;gap:10px;background:var(--blush);color:var(--wine);text-decoration:none;font-weight:700;
-       font-size:18px;padding:18px 30px;border-radius:999px;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);transition:transform .15s,box-shadow .15s}
-  .cta:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
-  .cta:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
+  .hero{background:var(--black);position:relative;overflow:hidden;padding-top:110px;padding-bottom:200px;
+        background-image:radial-gradient(ellipse at 20% 30%,rgba(255,255,255,.06),transparent 55%),radial-gradient(ellipse at 85% 80%,rgba(255,255,255,.05),transparent 50%)}
+  .hero-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;position:relative}
+  .name{position:relative;z-index:2;line-height:.86}
+  .name .tag{display:block;font-family:var(--drip);font-weight:400;font-size:clamp(120px,19vw,260px);color:var(--white);transform:rotate(-6deg);transform-origin:left bottom;margin-left:-8px;
+             text-shadow:0 0 18px rgba(255,255,255,.18)}
+  .name .stencil{display:block;font-family:var(--stencil);font-weight:400;font-size:clamp(70px,10.5vw,150px);letter-spacing:.02em;text-transform:uppercase;
+                 color:transparent;-webkit-text-stroke:2px var(--white);margin-top:8px}
+  .lead{position:relative;z-index:2;font-size:clamp(20px,2vw,24px);line-height:1.35;max-width:24em;margin-top:28px;color:var(--fog);font-weight:500}
+  .lead mark{background:var(--white);color:var(--black);padding:0 .25em;font-weight:800;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+  .actions{display:flex;align-items:center;gap:22px;margin-top:40px;position:relative;z-index:2;flex-wrap:wrap}
+  .cta{display:inline-block;font-family:var(--stencil);font-size:24px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--black);background:var(--white);
+       padding:16px 30px;clip-path:polygon(2% 6%,98% 0,100% 92%,1% 100%);transition:transform .15s}
+  .cta:hover{transform:rotate(-2deg) scale(1.04)}
+  .scribble{font-family:var(--spray);font-size:26px;color:var(--grey);display:flex;align-items:center;gap:8px;transform:rotate(-4deg)}
+  .scribble svg{width:70px;color:var(--grey)}
 
-  /* ---------- Běžící pás ---------- */
-  .ribbon{background:var(--fern);color:var(--mint);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);overflow:hidden;transform:rotate(-1.2deg);margin:-14px -20px 0;width:calc(100% + 40px);position:relative;z-index:5}
-  .ribbon-track{display:flex;width:max-content;animation:run 38s linear infinite;padding:18px 0}
-  .ribbon-track span{font-family:var(--serif);font-style:italic;font-size:clamp(28px,3.4vw,44px);white-space:nowrap;padding:0 28px;display:flex;align-items:center;gap:56px}
-  .ribbon-track span::after{content:"";width:16px;height:16px;border-radius:50% 0;background:var(--blush);transform:rotate(45deg)}
+  /* plakát s fotkou */
+  .poster{position:relative;justify-self:center;width:min(100%,400px);transform:rotate(4deg);z-index:1}
+  .poster .paper{background:var(--white);padding:16px 16px 56px;clip-path:var(--torn);filter:drop-shadow(0 20px 30px rgba(0,0,0,.6))}
+  .poster .ph{position:relative;overflow:hidden}
+  .poster img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;filter:grayscale(1) contrast(1.35) brightness(1.04)}
+  .poster .ph::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(0,0,0,.42) 1.1px,transparent 1.4px);background-size:5px 5px;mix-blend-mode:multiply;pointer-events:none}
+  .poster .caption{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-family:var(--stencil);font-size:24px;letter-spacing:.12em;color:var(--black);text-transform:uppercase}
+  .tape{position:absolute;width:120px;height:34px;background:rgba(214,214,212,.78);box-shadow:0 1px 2px rgba(0,0,0,.25);z-index:3;
+        clip-path:polygon(0 8%,6% 0,12% 10%,18% 0,100% 4%,96% 50%,100% 96%,0 100%,4% 50%)}
+  .tape.t-a{top:-14px;left:-26px;transform:rotate(-32deg)}
+  .tape.t-b{top:-10px;right:-30px;transform:rotate(28deg)}
+  .tape.t-c{bottom:-6px;right:30%;transform:rotate(-6deg);width:90px}
+  .x-mark{position:absolute;right:-6%;bottom:6%;width:150px;color:var(--white);opacity:.9;z-index:2;transform:rotate(8deg)}
+
+  /* ---------- Výstražné pásky ---------- */
+  .tapes{position:relative;height:180px;margin-top:-125px;z-index:5;pointer-events:none;overflow:hidden}
+  .band{position:absolute;left:-5%;width:110%;overflow:hidden;border-top:6px solid transparent;border-bottom:6px solid transparent;
+        border-image:repeating-linear-gradient(45deg,var(--white) 0 14px,var(--black) 14px 28px) 6}
+  .band.b1{top:38px;transform:rotate(-3deg);background:var(--white);color:var(--black)}
+  .band.b2{top:84px;transform:rotate(2.2deg);background:var(--black);color:var(--white)}
+  .track{display:flex;width:max-content;padding:10px 0;animation:run 34s linear infinite}
+  .band.b2 .track{animation-direction:reverse;animation-duration:42s}
+  .track span{font-family:var(--stencil);font-size:clamp(24px,2.6vw,34px);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;padding:0 22px;display:flex;align-items:center;gap:44px}
+  .track span::after{content:"✕";font-family:var(--body);font-weight:800;font-size:.7em}
   @keyframes run{to{transform:translateX(-50%)}}
-  @media (prefers-reduced-motion:reduce){.ribbon-track{animation:none}.cta{transition:none}html{scroll-behavior:auto}}
 
   /* ---------- Sekce ---------- */
-  section{padding:120px 0}
-  h2{font-weight:800;font-size:clamp(40px,6vw,80px);line-height:.95;letter-spacing:-.035em;font-variation-settings:"wdth" 80}
-  h2 em{font-family:var(--serif);font-weight:400;font-style:italic;letter-spacing:-.01em;font-variation-settings:normal}
+  section{padding:120px 0;position:relative}
+  .wall{background:var(--concrete);background-image:radial-gradient(ellipse at 70% 20%,rgba(255,255,255,.07),transparent 60%),linear-gradient(180deg,rgba(0,0,0,.15),transparent 30%,rgba(0,0,0,.2))}
+  .dark{background:var(--black)}
+  h2{font-family:var(--stencil);font-weight:400;font-size:clamp(56px,9vw,128px);line-height:.9;letter-spacing:.01em;text-transform:uppercase;margin-bottom:56px}
+  h2 .out{color:transparent;-webkit-text-stroke:2px var(--white)}
+  h2 .sp{font-family:var(--spray);text-transform:none;font-size:.62em;letter-spacing:0;display:inline-block;transform:rotate(-5deg) translateY(-.15em);color:var(--fog);margin-left:.12em}
 
   /* O mně */
-  .about{background:var(--paper)}
-  .about-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:72px;align-items:start}
-  .about h2{margin-bottom:36px}
-  .quote{font-family:var(--serif);font-size:clamp(30px,3.4vw,44px);line-height:1.12;color:var(--wine)}
-  .quote-wrap{position:relative;padding-top:8px}
-  .quote-wrap svg{width:90px;color:var(--fern);margin-bottom:18px}
-  .about-text p{margin-bottom:20px;max-width:36em}
-  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
-  .stat{border:2px solid var(--ink);border-radius:18px;padding:20px 18px;background:#fff;box-shadow:4px 4px 0 var(--ink)}
-  .stat b{display:block;font-weight:800;font-size:clamp(26px,2.6vw,36px);line-height:1;letter-spacing:-.03em;margin-bottom:8px;font-variation-settings:"wdth" 80}
-  .stat span{font-size:15px;line-height:1.35;display:block}
-  .stat:nth-child(1){background:var(--blush)}
-  .stat:nth-child(2){background:var(--mint)}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+  .spray-quote{font-family:var(--spray);font-size:clamp(36px,4.4vw,60px);line-height:1.05;color:var(--white);transform:rotate(-2deg);
+               text-shadow:0 0 14px rgba(255,255,255,.25)}
+  .about-text p{margin-bottom:20px;color:var(--fog);max-width:34em}
+  .about-text p strong{color:var(--white)}
+  .stickers{display:flex;gap:18px;flex-wrap:wrap;margin-top:36px}
+  .sticker{background:var(--white);color:var(--black);padding:14px 18px 12px;border:3px solid var(--black);outline:3px solid var(--white);box-shadow:4px 6px 0 rgba(0,0,0,.45);transform:rotate(var(--r,-3deg))}
+  .sticker b{display:block;font-family:var(--stencil);font-weight:400;font-size:34px;line-height:1;text-transform:uppercase}
+  .sticker span{font-size:14px;font-weight:600;line-height:1.3;display:block;margin-top:4px}
+  .sticker.round{border-radius:50%;width:150px;height:150px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:10px}
+  .sticker.inv{background:var(--black);color:var(--white);border-color:var(--white);outline-color:var(--black)}
 
-  /* Služby */
-  .services{background:var(--mint);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
-  .services h2{margin-bottom:56px}
-  .bento{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
-  .tile{border:2px solid var(--ink);border-radius:24px;padding:30px;box-shadow:6px 6px 0 var(--ink);background:#fff;display:flex;flex-direction:column;justify-content:space-between;min-height:220px}
-  .tile h3{font-weight:800;font-size:clamp(24px,2.3vw,32px);line-height:1;letter-spacing:-.025em;margin-bottom:16px;font-variation-settings:"wdth" 85}
-  .tile p{font-size:17px;line-height:1.5}
-  .t1{grid-column:span 4;background:var(--wine);color:var(--blush)}
-  .t1 h3{color:#fff;font-size:clamp(32px,3.6vw,52px)}
-  .t2{grid-column:span 2;background:var(--blush)}
-  .t3{grid-column:span 2}
-  .t4{grid-column:span 2;background:var(--fern);color:var(--mint)}
-  .t4 h3{color:#fff}
-  .t5{grid-column:span 2}
-  .t6{grid-column:span 6;flex-direction:row;align-items:center;gap:32px;min-height:0;background:var(--paper)}
-  .t6 h3{margin-bottom:0;flex:0 0 auto}
+  /* Služby – plakáty na zdi */
+  .posters{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 32px}
+  .card{position:relative;transform:rotate(var(--r,0deg))}
+  .card .paper{background:var(--white);color:var(--black);padding:34px 28px 30px;clip-path:var(--torn);min-height:100%;filter:drop-shadow(0 10px 14px rgba(0,0,0,.45))}
+  .card.inv .paper{background:var(--fog);color:var(--black)}
+  .card h3{font-family:var(--stencil);font-weight:400;font-size:clamp(30px,2.8vw,40px);line-height:.95;text-transform:uppercase;letter-spacing:.01em;margin-bottom:14px}
+  .card p{font-size:17px;line-height:1.5}
+  .card .tape{width:96px;height:28px;top:-12px;left:50%;margin-left:-48px;transform:rotate(-4deg)}
+  .card:nth-child(2) .tape{transform:rotate(6deg)}
+  .card:nth-child(5) .tape{left:14%;transform:rotate(-12deg)}
 
   /* Reference */
-  .refs{background:var(--paper)}
-  .refs h2{margin-bottom:48px}
-  .ref-list{list-style:none;border-top:2px solid var(--ink)}
-  .ref-list li{border-bottom:2px solid var(--ink)}
-  .ref-list a{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding:30px 8px;text-decoration:none;transition:background .2s,color .2s,padding .2s}
-  .ref-list strong{font-weight:800;font-size:clamp(34px,5.4vw,72px);line-height:1;letter-spacing:-.04em;font-variation-settings:"wdth" 78}
-  .ref-list span{font-size:18px;max-width:24em}
-  .ref-list a:hover{background:var(--wine);color:var(--blush);padding-left:28px}
-  .ref-list a:hover strong{color:#fff}
+  .ref-list{list-style:none}
+  .ref-list li{border-top:3px dashed var(--grey)}
+  .ref-list li:last-child{border-bottom:3px dashed var(--grey)}
+  .ref-list a{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center;padding:26px 0;text-decoration:none}
+  .ref-list strong{font-family:var(--stencil);font-weight:400;font-size:clamp(44px,7vw,100px);line-height:1;text-transform:uppercase;color:transparent;-webkit-text-stroke:2px var(--white);transition:color .2s}
+  .ref-list span{color:var(--fog);font-size:18px}
+  .ref-list a:hover strong{color:var(--white)}
+  .ref-list a:hover span{color:var(--white)}
 
   /* Spolupráce */
-  .process{background:var(--wine);color:var(--blush);position:relative;overflow:hidden}
-  .process h2{color:#fff;margin-bottom:64px}
   .steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:36px}
-  .steps li{counter-increment:s;font-size:18px;color:#fff;border-top:2px solid var(--blush);padding-top:20px}
-  .steps li::before{content:counter(s);display:block;font-family:var(--serif);font-style:italic;font-size:88px;line-height:.8;color:var(--blush);margin-bottom:16px}
-  .deal{margin-top:80px;display:flex;align-items:center;gap:56px;flex-wrap:wrap}
-  .stamp{flex:0 0 auto;width:230px;height:230px;border-radius:50%;background:var(--blush);color:var(--wine);border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink);
-         display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(-8deg)}
-  .stamp b{font-weight:800;font-size:64px;line-height:.9;letter-spacing:-.05em;font-variation-settings:"wdth" 75}
-  .stamp span{font-size:15px;font-weight:600;margin-top:6px;line-height:1.3}
-  .deal ul{list-style:none;font-size:20px;color:#fff;display:grid;gap:10px}
-  .deal li::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50% 0;background:var(--blush);transform:rotate(45deg);margin-right:14px;vertical-align:middle}
+  .steps li{counter-increment:s;color:var(--fog);font-size:18px}
+  .steps li::before{content:counter(s);display:block;font-family:var(--drip);font-size:110px;line-height:.9;color:var(--white);margin-bottom:12px}
+  .deal{margin-top:90px;display:flex;align-items:center;gap:64px;flex-wrap:wrap}
+  .sticker.round.price-sticker{width:240px;height:240px;--r:-10deg}
+  .price-sticker b{font-size:60px}
+  .price-sticker span{font-size:16px}
+  .deal ul{list-style:none;display:grid;gap:12px;font-size:20px}
+  .deal li{display:flex;gap:14px;align-items:baseline}
+  .deal li::before{content:"✕";font-weight:800;color:var(--grey)}
 
   /* Kontakt */
-  .contact{background:var(--blush);color:var(--wine);border-top:2px solid var(--ink)}
-  .contact h2{color:var(--wine);margin-bottom:24px}
-  .contact .intro{font-size:20px;max-width:30em;margin-bottom:44px;color:var(--ink)}
-  .mail{display:inline-block;font-family:var(--serif);font-style:italic;font-size:clamp(34px,6.4vw,92px);line-height:1;color:var(--wine);text-decoration:none;
-        border-bottom:4px solid var(--wine);padding-bottom:6px;word-break:break-all}
-  .mail:hover{color:var(--fern);border-color:var(--fern)}
-  .contact-meta{display:flex;gap:48px;flex-wrap:wrap;margin-top:56px;font-size:16px;color:var(--ink)}
-  .contact-meta b{display:block;font-weight:700;color:var(--wine)}
-  .contact-meta a{color:var(--ink)}
+  .contact h2{margin-bottom:28px}
+  .contact .intro{font-size:20px;max-width:30em;color:var(--fog);margin-bottom:48px}
+  .mail-wrap{position:relative;display:inline-block}
+  .mail{font-family:var(--stencil);font-size:clamp(34px,6.6vw,96px);line-height:1;text-transform:uppercase;text-decoration:none;color:var(--white);word-break:break-all;position:relative;z-index:1}
+  .mail-wrap svg{position:absolute;left:-2%;bottom:-26px;width:104%;height:40px;color:var(--white)}
+  .mail:hover{color:var(--black);background:var(--white)}
+  .contact-meta{display:flex;gap:56px;flex-wrap:wrap;margin-top:72px;color:var(--fog);font-size:16px}
+  .contact-meta b{display:block;font-family:var(--stencil);font-weight:400;font-size:20px;letter-spacing:.06em;text-transform:uppercase;color:var(--white)}
 
-  footer{background:var(--ink);color:var(--blush);padding:32px 0;font-size:15px}
+  footer{background:var(--black);border-top:6px solid transparent;border-image:repeating-linear-gradient(45deg,var(--white) 0 14px,var(--black) 14px 28px) 6;padding:30px 0;font-size:15px;color:var(--grey)}
   footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-  footer a{color:#fff}
+  footer a{color:var(--white)}
+
+  @media (prefers-reduced-motion:reduce){.track{animation:none}.cta,.ref-list strong{transition:none}html{scroll-behavior:auto}}
 
   /* ---------- Responzivita ---------- */
   @media (max-width:960px){
-    .hero-inner{grid-template-columns:1fr;gap:32px}
-    .photo{width:min(70%,300px);margin-left:auto}
-    .name .last{margin-left:.2em}
-    .about-grid{grid-template-columns:1fr;gap:48px}
-    .bento{grid-template-columns:1fr 1fr}
-    .t1,.t6{grid-column:span 2}
-    .t2,.t3,.t4,.t5{grid-column:span 1}
-    .t6{flex-direction:column;align-items:flex-start;gap:12px}
+    .hero-grid,.about-grid{grid-template-columns:1fr;gap:56px}
+    .poster{width:min(80%,340px)}
+    .posters{grid-template-columns:1fr 1fr}
     .steps{grid-template-columns:1fr 1fr}
-    .ref-list a{grid-template-columns:1fr;gap:8px}
+    .ref-list a{grid-template-columns:1fr;gap:6px}
   }
   @media (max-width:640px){
     nav{display:none}
-    section{padding:80px 0}
-    .name{font-size:22vw}
-    .name .last{margin-left:.12em}
-    .photo{width:72%;margin-right:10px}
-    .bento,.steps{grid-template-columns:1fr}
-    .t1,.t2,.t3,.t4,.t5,.t6{grid-column:span 1}
-    .stats{grid-template-columns:1fr}
-    .sprig{display:none}
-    .stamp{width:190px;height:190px}
-    .stamp b{font-size:52px}
+    section{padding:84px 0}
+    .name .tag{font-size:31vw}
+    .name .stencil{font-size:17vw}
+    .posters,.steps{grid-template-columns:1fr}
+    .x-mark{width:100px;right:-4%}
+    .sticker.round.price-sticker{width:200px;height:200px}
+    .price-sticker b{font-size:48px}
   }
 </style>
 </head>
@@ -189,92 +196,97 @@
 
 <main>
   <div class="hero">
-    <div class="wrap">
-      <div class="hero-inner">
-        <h1 class="name" aria-label="Inka Šulcová"><span>Inka</span><span class="last">Šulcová</span></h1>
-        <div class="photo">
-          <img src="foto.jpg" width="720" height="960" alt="Inka Šulcová">
-          <svg class="sprig" viewBox="0 0 120 160" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M60 156C58 118 62 72 70 8"/>
-            <path d="M61 128c-14-6-28-4-40 6 12 6 27 6 40-6z"/>
-            <path d="M62 102c13-9 28-10 42-2-12 9-28 10-42 2z"/>
-            <path d="M63 76c-12-8-26-9-38-2 11 8 26 9 38 2z"/>
-            <path d="M66 50c11-9 24-11 37-5-11 9-25 11-37 5z"/>
-            <path d="M68 26c-9-7-20-8-30-3 9 7 20 8 30 3z"/>
-          </svg>
-        </div>
-      </div>
-      <div class="hero-bottom">
-        <p class="tagline">Postarám se o obsah a data vašeho e-shopu na Shoptetu, abyste se vy mohli <em>věnovat prodeji.</em></p>
-        <a class="cta" href="#kontakt">Nezávazně poptat</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="ribbon" aria-hidden="true">
-    <div class="ribbon-track">
-      <span>texty</span><span>SEO a GEO</span><span>nastavení e-shopu</span><span>UX</span><span>hromadné importy</span><span>feedy</span><span>slovenská verze</span>
-      <span>texty</span><span>SEO a GEO</span><span>nastavení e-shopu</span><span>UX</span><span>hromadné importy</span><span>feedy</span><span>slovenská verze</span>
-    </div>
-  </div>
-
-  <section id="o-mne" class="about">
-    <div class="wrap about-grid">
+    <div class="wrap hero-grid">
       <div>
-        <h2>O <em>mně</em></h2>
-        <div class="quote-wrap">
-          <svg viewBox="0 0 90 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M3 18c14-14 26 10 42-2s28-12 42 0"/></svg>
-          <p class="quote">Dobrý popis produktu nestačí, když zákazník nenajde kategorii nebo filtr nefunguje.</p>
+        <h1 class="name" aria-label="Inka Šulcová"><span class="tag" aria-hidden="true">Inka</span><span class="stencil" aria-hidden="true">Šulcová</span></h1>
+        <p class="lead">Postarám se o obsah a data vašeho e-shopu na Shoptetu, abyste se vy mohli <mark>věnovat prodeji.</mark></p>
+        <div class="actions">
+          <a class="cta" href="#kontakt">Nezávazně poptat</a>
+          <span class="scribble" aria-hidden="true">
+            <svg viewBox="0 0 70 30" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M66 20C48 4 24 28 6 12"/><path d="M14 4 6 12l10 5"/></svg>
+            od roku 2010
+          </span>
         </div>
       </div>
-      <div class="about-text">
-        <p>E-shopům se věnuji od roku 2010. Za tu dobu jsem prošla vším, co provoz e-shopu obnáší – od zakládání produktů a psaní textů přes nastavení administrace až po feedy, srovnávače a úpravy vzhledu. Poslední čtyři roky se specializuji na platformu Shoptet.</p>
-        <p>Vystudovala jsem obor Český jazyk a literatura a psaní textů se věnuji od vysoké školy. Odborné znalosti mám také ze střední zahradnické školy se specializací na ekologii a tvorbu krajiny, a proto mi sedí i texty o zahradě, pěstování a přírodě.</p>
-        <p>Baví mě řešit e-shop jako celek. Proto se dívám na texty, SEO, GEO (viditelnost v AI vyhledávačích), interní nastavení i UX najednou.</p>
-        <div class="stats">
-          <div class="stat"><b>2010</b><span>od té doby dělám e-shopy</span></div>
-          <div class="stat"><b>4 roky</b><span>specializace na Shoptet</span></div>
-          <div class="stat"><b>Čeština</b><span>vystudovaný obor Český jazyk a literatura</span></div>
+      <div class="poster">
+        <span class="tape t-a"></span><span class="tape t-b"></span>
+        <div class="paper">
+          <div class="ph"><img src="foto.jpg" width="720" height="960" alt="Inka Šulcová"></div>
+          <span class="caption">E-shopy na Shoptetu</span>
+        </div>
+        <span class="tape t-c"></span>
+        <svg class="x-mark" viewBox="0 0 150 150" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" aria-hidden="true">
+          <path d="M20 22c30 28 72 72 110 108"/><path d="M128 18C98 52 56 94 24 128"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="tapes" aria-hidden="true">
+    <div class="band b1"><div class="track">
+      <span>texty</span><span>SEO a GEO</span><span>nastavení e-shopu</span><span>UX</span><span>hromadné importy</span><span>feedy</span><span>slovenská verze</span>
+      <span>texty</span><span>SEO a GEO</span><span>nastavení e-shopu</span><span>UX</span><span>hromadné importy</span><span>feedy</span><span>slovenská verze</span>
+    </div></div>
+    <div class="band b2"><div class="track">
+      <span>Shoptet</span><span>od roku 2010</span><span>práce na dálku</span><span>čeština a slovenština</span><span>Heureka</span><span>Mergado</span>
+      <span>Shoptet</span><span>od roku 2010</span><span>práce na dálku</span><span>čeština a slovenština</span><span>Heureka</span><span>Mergado</span>
+    </div></div>
+  </div>
+
+  <section id="o-mne" class="wall">
+    <div class="wrap">
+      <h2>O <span class="out">mně</span></h2>
+      <div class="about-grid">
+        <p class="spray-quote">Dobrý popis produktu nestačí, když zákazník nenajde kategorii nebo filtr nefunguje.</p>
+        <div class="about-text">
+          <p>E-shopům se věnuji od roku 2010. Za tu dobu jsem prošla vším, co provoz e-shopu obnáší – od zakládání produktů a psaní textů přes nastavení administrace až po feedy, srovnávače a úpravy vzhledu. <strong>Poslední čtyři roky se specializuji na platformu Shoptet.</strong></p>
+          <p>Vystudovala jsem obor Český jazyk a literatura a psaní textů se věnuji od vysoké školy. Odborné znalosti mám také ze střední zahradnické školy se specializací na ekologii a tvorbu krajiny, a proto mi sedí i texty o zahradě, pěstování a přírodě.</p>
+          <p>Baví mě řešit e-shop jako celek. Proto se dívám na texty, SEO, GEO (viditelnost v AI vyhledávačích), interní nastavení i UX najednou.</p>
+          <div class="stickers">
+            <div class="sticker" style="--r:-4deg"><b>2010</b><span>od té doby dělám e-shopy</span></div>
+            <div class="sticker inv" style="--r:3deg"><b>4 roky</b><span>specializace na Shoptet</span></div>
+            <div class="sticker" style="--r:-2deg"><b>Čeština</b><span>vystudovaný obor</span></div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="sluzby" class="services">
+  <section id="sluzby" class="dark">
     <div class="wrap">
-      <h2>S čím <em>pomohu</em></h2>
-      <div class="bento">
-        <div class="tile t1">
+      <h2>S čím <span class="sp">pomohu</span></h2>
+      <div class="posters">
+        <div class="card" style="--r:-2deg"><span class="tape"></span><div class="paper">
           <h3>Texty, SEO a GEO</h3>
           <p>Produktové a kategoriové popisy, meta description a FAQ, které fungují ve vyhledávačích i v AI odpovědích a zákazníkům usnadní nákup.</p>
-        </div>
-        <div class="tile t2">
+        </div></div>
+        <div class="card inv" style="--r:1.5deg"><span class="tape"></span><div class="paper">
           <h3>Nastavení e-shopu a UX</h3>
           <p>Interní nastavení administrace, struktura kategorií a filtrů a úpravy šablony pomocí CSS a JavaScriptu.</p>
-        </div>
-        <div class="tile t3">
+        </div></div>
+        <div class="card" style="--r:-1deg"><span class="tape"></span><div class="paper">
           <h3>Hromadné importy</h3>
           <p>Zakládání a úpravy stovek produktů najednou přes XLSX a CSV: varianty, ceny, parametry, kategorie a filtrování.</p>
-        </div>
-        <div class="tile t4">
+        </div></div>
+        <div class="card inv" style="--r:2deg"><span class="tape"></span><div class="paper">
           <h3>Feedy a srovnávače</h3>
           <p>Feedy pro Heureku, Zboží.cz, Alzu a Mergado, napojení dodavatelských XML feedů.</p>
-        </div>
-        <div class="tile t5">
+        </div></div>
+        <div class="card" style="--r:-2.5deg"><span class="tape"></span><div class="paper">
           <h3>Slovenská verze</h3>
           <p>Plnohodnotný překlad produktů a kategorií do slovenštiny se zachováním HTML struktury.</p>
-        </div>
-        <div class="tile t6">
-          <h3>Průběžná správa obsahu</h3>
+        </div></div>
+        <div class="card" style="--r:1deg"><span class="tape"></span><div class="paper">
+          <h3>Průběžná správa</h3>
           <p>Pravidelná péče o e-shop: nové produkty, aktualizace cen a skladovosti, kategorie a texty.</p>
-        </div>
+        </div></div>
       </div>
     </div>
   </section>
 
-  <section id="reference" class="refs">
+  <section id="reference" class="wall">
     <div class="wrap">
-      <h2>E-shopy, které <em>spravuji</em></h2>
+      <h2>E-shopy, které <span class="sp">spravuji</span></h2>
       <ul class="ref-list">
         <li><a href="https://www.kleckashop.cz" target="_blank" rel="noopener"><strong>kleckashop.cz</strong><span>Široký sortiment pro zahradu, pěstování a chovatele.</span></a></li>
         <li><a href="https://www.moderninakup.cz" target="_blank" rel="noopener"><strong>moderninakup.cz</strong><span>Kuchyňské a domácí potřeby včetně vlastních značek.</span></a></li>
@@ -283,9 +295,9 @@
     </div>
   </section>
 
-  <section id="spoluprace" class="process">
+  <section id="spoluprace" class="dark">
     <div class="wrap">
-      <h2>Jak spolupráce <em>probíhá</em></h2>
+      <h2>Jak to <span class="out">probíhá</span></h2>
       <ol class="steps">
         <li>Napíšete mi, co potřebujete, ideálně i s odkazem na váš e-shop.</li>
         <li>Navrhnu postup a pošlu cenu předem – za projekt nebo za hodinu, podle rozsahu.</li>
@@ -293,7 +305,7 @@
         <li>Výsledek společně zkontrolujeme. U větších úprav nejdřív ověřím vzorek produktů.</li>
       </ol>
       <div class="deal">
-        <div class="stamp"><b>500 Kč</b><span>za hodinu<br>bez DPH</span></div>
+        <div class="sticker round price-sticker"><b>500 Kč</b><span>za hodinu<br>bez DPH</span></div>
         <ul>
           <li>U větších zakázek cena za projekt předem</li>
           <li>Spolupráce na dálku po celé ČR a SR</li>
@@ -304,11 +316,14 @@
     </div>
   </section>
 
-  <section id="kontakt" class="contact">
+  <section id="kontakt" class="wall contact">
     <div class="wrap">
-      <h2>Ozvěte se <em>mi</em></h2>
+      <h2>Ozvěte <span class="sp">se mi</span></h2>
       <p class="intro">Popište, s čím potřebujete pomoct, a pošlete odkaz na váš e-shop. Odpovím s návrhem postupu a cenou.</p>
-      <a class="mail" href="mailto:inka.sulcova@gmail.com">inka.sulcova@gmail.com</a>
+      <span class="mail-wrap">
+        <a class="mail" href="mailto:inka.sulcova@gmail.com">inka.sulcova@gmail.com</a>
+        <svg viewBox="0 0 600 40" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" aria-hidden="true"><path d="M6 24C120 8 260 34 380 16s170 4 214 10"/></svg>
+      </span>
       <div class="contact-meta">
         <div><b>Inka Šulcová</b>IČO 02582805, plátce DPH</div>
         <div><b>LinkedIn</b><a href="https://www.linkedin.com/in/inka-sulcova/" target="_blank" rel="noopener">linkedin.com/in/inka-sulcova</a></div>
